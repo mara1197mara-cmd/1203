@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "熬夜大二生",
+    "intro": "期中考前連熬三晚的大學生",
+    "budget": 60,
+    "wants": ["招牌鍋貼"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "吃飽了，回去繼續啃課本。",
+      "hated_on_menu": "今天的菜單我沒辦法。",
+      "not_on_menu": "沒有招牌鍋貼？只好啃泡麵了。",
+      "sold_out": "又賣完了，讀書讀到太晚。",
+      "too_expensive": "考試週還漲價，學生好難。"
+    }
+  },
+  {
+    "name": "改考卷助教",
+    "intro": "幫教授改考卷改到眼花的助教",
+    "budget": 110,
+    "wants": ["玉米鍋貼", "酸辣湯"],
+    "hates": "韭菜鍋貼",
+    "days": [2, 3, 4],
+    "count": 5,
+    "lines": {
+      "bought": "吃完繼續改考卷，撐住。",
+      "hated_on_menu": "有韭菜味，實驗室會被嫌棄。",
+      "not_on_menu": "沒有玉米鍋貼？今天真不順。",
+      "sold_out": "改完考卷來，玉米就沒了。",
+      "too_expensive": "助教薪水撐不起這價錢。"
+    }
+  },
+  {
+    "name": "巷口阿姨",
+    "intro": "每天幫考生買宵夜的阿姨",
+    "budget": 100,
+    "wants": ["韭菜鍋貼", "豆漿"],
+    "hates": null,
+    "days": [1, 3, 5],
+    "count": 6,
+    "lines": {
+      "bought": "帶回去給樓上的考生補補。",
+      "hated_on_menu": "今天這菜單，阿姨不買了。",
+      "not_on_menu": "沒有韭菜鍋貼？孩子們最愛的。",
+      "sold_out": "韭菜的賣完啦？下次早點來。",
+      "too_expensive": "這麼貴，阿姨買不下手啦。"
+    }
+  }
+]
